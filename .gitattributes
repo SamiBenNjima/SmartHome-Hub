@@ -1,0 +1,9 @@
+# Normalisation des fins de ligne.
+* text=auto
+
+# Les scripts shell doivent rester en LF (exécutés sous Linux en CI / QEMU).
+*.sh text eol=lf
+
+# Binaires firmware — pas de conversion.
+*.bin binary
+*.elf binary

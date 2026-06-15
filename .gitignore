@@ -1,0 +1,31 @@
+# --- ESP-IDF / build ---
+build/
+firmware/build/
+sdkconfig
+sdkconfig.old
+firmware/sdkconfig
+firmware/sdkconfig.old
+*.bin
+*.elf
+*.map
+
+# --- Dépendances managées ESP-IDF ---
+managed_components/
+firmware/managed_components/
+dependencies.lock
+
+# --- Outils / IDE ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Node-RED (données runtime utilisateur) ---
+node-red/.node-red/
+node-modules/
+node_modules/
+
+# --- Python venv éventuel (scripts) ---
+.venv/
+__pycache__/
